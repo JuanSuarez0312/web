@@ -129,7 +129,7 @@ section .servicios{
     gap: 20px;
     width: 25%;
     border: #333 solid 1px;
-    radius: 5px;
+    border-radius: 5px;
 }
 
 section .servicios .servicio{
